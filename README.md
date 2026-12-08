@@ -7,9 +7,9 @@
 
 | Campo | Dato |
 |-------|------|
-| **Nombre y Apellido** | |
-| **Legajo** | |
-| **Correo electrónico** | |
+| **Nombre y Apellido** | Franco Lafitte Guadarrama |
+| **Legajo** | 31971 |
+| **Correo electrónico** | francolafitte@gmail.com |
 
 ---
 
