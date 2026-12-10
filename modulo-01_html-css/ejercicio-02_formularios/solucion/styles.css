@@ -1,0 +1,79 @@
+/* TP-CHECK: 1.2 | Lafitte Guadarrama, Franco | un label explícito con for es importante porque conecta el texto de la etiqueta con el campo en el codigo */
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+form {
+    max-width: 600px;
+}
+
+fieldset {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+}
+
+/* Para que los labels de radio y checkbox queden al lado y no arriba */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    display: inline;
+    font-weight: normal;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 2px solid #ccc;
+    box-sizing: border-box;
+}
+
+.obligatorio {
+    color: #c62828;
+}
+
+/* --- LOS 5 ESTADOS OBLIGATORIOS --- */
+input:hover, select:hover, textarea:hover {
+    border-color: #666;
+}
+
+/* Focus bien visible (WCAG 2.4.7) */
+input:focus, select:focus, textarea:focus {
+    outline: 3px solid #1565c0;
+    border-color: #1565c0;
+}
+
+input:disabled, select:disabled, textarea:disabled {
+    background-color: #eeeeee;
+    cursor: not-allowed;
+}
+
+input:valid, select:valid, textarea:valid {
+    border-color: #2e7d32;
+}
+
+input:invalid, select:invalid, textarea:invalid {
+    border-color: #c62828;
+}
+
+/* Ocultar el mensaje de error y mostrarlo solo cuando el campo es inválido */
+.error-message {
+    display: none;
+    color: #c62828;
+    font-size: 0.875rem;
+}
+
+input:invalid ~ .error-message,
+select:invalid ~ .error-message,
+textarea:invalid ~ .error-message {
+    display: block;
+}
