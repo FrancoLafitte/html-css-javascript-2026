@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Blog Tech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Logo del Blog Tech">
+        <nav>
+            <ul>
+                <li><a href="Inicio">Inicio</a></li>
+                <li><a href="Articulos">Artículos</a></li>
+                <li><a href="SobreNosotros">Sobre nosotros</a></li>
+                <li><a href="Contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Contáctanos</h1>
+        <p>Dejanos tu mensaje y te responderemos a la brevedad.</p>
+
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>Datos personales</legend>
+                 <p> 
+                    <label for="nombre"> Nombre <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <input type="text" id="nombre" name="nombre" required aria-required="true" aria-describedby="error-nombre">
+                    <span id="error-nombre" class="error-message">Por favor, ingresa tu nombre</span>
+                 </p>
+                 <p>
+                    <label for="email">Email <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required aria-required="true" aria-describedby="error-email">
+                    <span id="error-email" class="error-message">Ingresá un correo electrónico válido.</span>
+                 </p>
+                 <p>
+                    <label for="telefono">Teléfono (opcional)</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="221-1234567" pattern="[0-9\-\s]{7,15}" aria-describedby="error-tel">
+                    <span id="error-tel" class="error-message">Usá solo números y guiones (7 a 15 caracteres).</span>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Tu consulta</legend>
+                <p>Tipo de mensaje:</p>
+                <p>
+                    <input type="radio" id="tipo-consulta" name="tipo" value="consulta" required>
+                    <label for="tipo-consulta">Consulta</label>
+
+                    <input type="radio" id="tipo-sugerencia" name="tipo" value="sugerencia">
+                    <label for="tipo-sugerencia">Sugerencia</label>
+                </p>
+                <p>
+                    <label for="motivo">Motivo <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <select id="motivo" name="motivo" required aria-required="true" aria-describedby="error-motivo">
+                        <option value="">Seleccioná una opción...</option>
+                        <option value="presupuesto">Presupuesto</option>
+                        <option value="soporte">Soporte</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <span id="error-motivo" class="error-message">Elegí un motivo de la lista.</span>
+                </p>
+                <p>
+                    <label for="mensaje">Mensaje <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required aria-required="true" aria-describedby="error-mensaje"></textarea>
+                    <span id="error-mensaje" class="error-message">Escribí tu mensaje.</span>
+                </p>
+            </fieldset>
+            <p>
+                <input type="checkbox" id="terminos" name="terminos" required aria-required="true">
+                <label for="terminos">Acepto los términos y condiciones <span class="obligatorio" aria-hidden="true">*</span></label>
+            </p>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2023 Blog Tech. Todos los derechos reservados.</p>
+        <ul>
+            <li><a href="AvisoLegal">Aviso legal</a></li>
+            <li><a href="PoliticaPrivacidad">Política de privacidad</a></li>
+            <li><a href="Contacto">Contacto</a></li>
+        </ul>
+    </footer>
+<!-- La diferencia entre aria-required y required es: required hace que el navegador valide el campo y no deje enviar el formulario si esta vacio. aria-required="true" solo le avisa a los lectores de la pantalla que el campo es obligatorio, pero no valida nada por si solo. -->
+</body>
+</html>
