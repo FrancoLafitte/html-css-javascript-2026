@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazine Digital | Tech & Diseño</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- auto-fit vs auto-fill:  ambos crean tantas columnas como entren según el minmax; si sobra espacio, auto-fill mantiene columnas vacías reservadas y auto-fit las colapsa a 0 para estirar las tarjetas existentes-->
+    <div class="grid-contenedor">
+        <header class="site-header">
+            <img src="https://placehold.co/120x40?text=MAGAZINE" alt="Logo Magazine Digital">
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Magazine</a></li>
+                    <li><a href="#">Tendencias</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <aside class="sidebar">
+            <section>
+                <h2>Artículos recientes</h2>
+                <ul>
+                    <li><a href="#">CSS Subgrid en proyectos reales</a></li>
+                    <li><a href="#">Tipografía variable en la web</a></li>
+                    <li><a href="#">Accesibilidad desde el diseño</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Newsletter</h2>
+                <form action="#" method="POST">
+                    <label for="newsletter-email">Recibí lo mejor de la semana:</label>
+                    <input type="email" id="newsletter-email" name="email" placeholder="tu@email.com" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </section>
+
+            <section>
+                <h2>Redes sociales</h2>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                </ul>
+            </section>
+        </aside>
+        <article class="articulo-principal">
+            <h1>El futuro del diseño web con CSS Grid</h1>
+            <p>Publicado el <time datetime="2026-12-10">10 de diciembre de 2026</time> · Diseño Web</p>
+            <img src="https://picsum.photos/800/400?random=10" alt="Espacio de trabajo de diseño digital">
+            <p>Durante años maquetar layouts complejos en la web requería trucos con floats o decenas de contenedores anidados. CSS Grid cambió las reglas permitiendo pensar en filas y columnas al mismo tiempo.</p>
+            <p>Hoy los equipos de diseño y desarrollo trabajan con grillas explícitas que separan la estructura visual del orden del HTML, logrando sitios más limpios y fáciles de mantener.</p>
+        </article>
+        <blockquote class="quote">
+            "La grilla no limita la creatividad; le da estructura para que el contenido respire."
+        </blockquote>
+        <section class="cards">
+            <!-- Esta tarjeta tiene la clase extra "card-destacada" para ocupar 2 columnas (REQ-1.4.10) -->
+            <article class="card card-destacada">
+                <img src="https://picsum.photos/600/300?random=1" alt="Diseño de interfaces modernas">
+                <span class="tag">UI/UX</span>
+                <h2>Sistemas de diseño escalables</h2>
+                <time datetime="2026-12-08">8 dic 2026</time>
+                <p>Cómo organizar tokens, componentes y grillas para que un producto crezca sin romperse.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=2" alt="Código CSS en pantalla">
+                <span class="tag">CSS</span>
+                <h2>Flexbox vs Grid</h2>
+                <time datetime="2026-12-06">6 dic 2026</time>
+                <p>Cuándo conviene usar una dimensión y cuándo dar el salto a dos dimensiones.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=3" alt="Paleta de colores digitales">
+                <span class="tag">Color</span>
+                <h2>Contraste y legibilidad</h2>
+                <time datetime="2026-12-04">4 dic 2026</time>
+                <p>Guía práctica para elegir paletas accesibles sin perder identidad visual.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=4" alt="Dispositivos móviles">
+                <span class="tag">Responsive</span>
+                <h2>Diseño sin media queries</h2>
+                <time datetime="2026-12-02">2 dic 2026</time>
+                <p>Técnicas modernas con minmax y clamp para adaptarse a cualquier pantalla.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=5" alt="Tipografía editorial">
+                <span class="tag">Tipografía</span>
+                <h2>Jerarquía en revistas digitales</h2>
+                <time datetime="2026-11-29">29 nov 2026</time>
+                <p>Cómo combinar tamaños de títulos y espacios en blanco para guiar la lectura.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250?random=6" alt="Rendimiento web">
+                <span class="tag">Performance</span>
+                <h2>Imágenes livianas en la web</h2>
+                <time datetime="2026-11-25">25 nov 2026</time>
+                <p>Formatos modernos y buenas prácticas para que tu galería cargue al instante.</p>
+                <a href="#">Leer más</a>
+            </article>
+        </section>
+        <footer class="site-footer">
+            <p>&copy; 2026 Magazine Digital. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
