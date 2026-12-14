@@ -1,0 +1,201 @@
+/* TP-CHECK: 1.5 | Lafitte Guadarrama, Franco | mobile-first significa: diseñar y escribir primero los estilos base para pantallas chicas, y luego ir agregando estilos y columnas para pantallas mas grandes usando media queries con min-width */
+
+:root {
+    --color-primario: #2563eb;
+    --color-fondo: #f8fafc;
+    --color-texto: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grid-contenedor {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1rem;
+    grid-template-areas:
+        "header"
+        "main-content"
+        "sidebar"
+        "quote"
+        "cards"
+        "footer";
+}
+
+.site-header {
+    grid-area: header;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.menu-icon {
+    font-size: 1.75rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.nav-menu {
+    display: none; 
+    width: 100%;
+    padding-top: 1rem;
+}
+
+.nav-menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.menu-toggle:checked ~ .nav-menu {
+    display: flex;
+}
+
+.articulo-principal {
+    grid-area: main-content;
+    background: white;
+    padding: 1.25rem;
+    border-radius: 8px;
+}
+
+
+h1 {
+    font-size: 1.5rem; /* 24px en mobile */
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: white;
+    padding: 1.25rem;
+    border-radius: 8px;
+}
+
+.quote {
+    grid-area: quote;
+    margin: 0;
+    padding: 1.5rem;
+    background: white;
+    border-left: 4px solid var(--color-primario);
+    font-style: italic;
+    font-size: 1.15rem;
+    text-align: center;
+}
+
+.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.site-footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+@media (min-width: 640px) {
+    .menu-icon {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        width: auto;
+        padding-top: 0;
+    }
+
+    .nav-menu ul {
+        flex-direction: row;
+        gap: 1.25rem;
+    }
+
+    h1 {
+        font-size: 2.25rem; 
+    }
+    .cards {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .card-destacada {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 1024px) {
+    
+    .grid-contenedor {
+        grid-template-columns: 2fr 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem 2rem;
+        grid-template-areas:
+            "header header"
+            "main-content sidebar"
+            "quote quote"
+            "cards cards"
+            "footer footer";
+    }
+
+    h1 {
+        font-size: 3rem; 
+    }
+
+    p {
+        line-height: 1.5; 
+    }
+    .articulo-principal p {
+        max-width: 65ch;
+    }
+
+    .cards {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (min-width: 1200px) {
+    .grid-contenedor {
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+}

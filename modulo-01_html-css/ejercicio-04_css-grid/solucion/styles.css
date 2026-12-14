@@ -1,4 +1,4 @@
-/* TP-CHECK: 1.4 | Lafitte Guadarrama, Franco | grid-template-areas hace: [completá con tu definición] */
+/* TP-CHECK: 1.4 | Lafitte Guadarrama, Franco | grid-template-areas hace: permite dibujar el layout nombrando areas por filas y columnas para ubicar cada elemento sin depender del orden del HTML */
 
 :root {
     --color-primario: #2563eb;
