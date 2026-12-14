@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Diseño y Temas</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="components.css">
+</head>
+<body>
+    <header class="site-header">
+        <strong>Design System</strong>
+        <button id="theme-toggle" class="btn btn-outlined" type="button">Cambiar tema</button>
+    </header>
+
+    <main>
+        <section>
+            <h1>Sistema de Diseño (h1)</h1>
+            <h2>Subtítulo de sección (h2)</h2>
+            <h3>Encabezado nivel 3 (h3)</h3>
+            <h4>Encabezado nivel 4 (h4)</h4>
+            <p>Párrafo de ejemplo usando variables CSS para tamaño, color e interlineado.</p>
+            <small>Texto secundario pequeño usando --fs-sm y --color-texto-suave.</small>
+        </section>
+
+        <section>
+            <h2>Paleta de colores</h2>
+            <div class="paleta">
+                <div class="muestra c-primario">Primario</div>
+                <div class="muestra c-secundario">Secundario</div>
+                <div class="muestra c-fondo">Fondo</div>
+                <div class="muestra c-superficie">Superficie</div>
+                <div class="muestra c-acento">Acento</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Botones</h2>
+            <div class="grupo-flex">
+                <button class="btn btn-primario" type="button">Primario</button>
+                <button class="btn btn-secundario" type="button">Secundario</button>
+                <button class="btn btn-outlined" type="button">Outlined</button>
+                <button class="btn btn-primario" type="button" disabled>Deshabilitado</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tarjeta</h2>
+            <article class="card">
+                <img src="https://picsum.photos/400/220?random=1" alt="Imagen de muestra">
+                <div class="card-body">
+                    <h3>Componente Card</h3>
+                    <p>Tarjeta construida usando tokens de superficie, borde, radio y sombra.</p>
+                    <button class="btn btn-primario" type="button">Acción</button>
+                </div>
+            </article>
+        </section>
+
+        <section>
+            <h2>Inputs</h2>
+            <div class="campo">
+                <label for="inp-normal">Input normal</label>
+                <input id="inp-normal" class="input" type="text" placeholder="Escribí algo...">
+            </div>
+            <div class="campo">
+                <label for="inp-error">Input con error</label>
+                <input id="inp-error" class="input input-error" type="text" value="Dato inválido">
+            </div>
+            <div class="campo">
+                <label for="inp-disabled">Input deshabilitado</label>
+                <input id="inp-disabled" class="input" type="text" value="Bloqueado" disabled>
+            </div>
+            <div class="campo">
+                <label for="sel">Select</label>
+                <select id="sel" class="input">
+                    <option>Opción 1</option>
+                    <option>Opción 2</option>
+                </select>
+            </div>
+            <div class="campo">
+                <label for="txt">Textarea</label>
+                <textarea id="txt" class="input" rows="3" placeholder="Comentario..."></textarea>
+            </div>
+        </section>
+
+        <section>
+            <h2>Badges y Alertas</h2>
+            <div class="grupo-flex" style="margin-bottom: var(--sp-md);">
+                <span class="badge badge-primario">Nuevo</span>
+                <span class="badge badge-acento">Destacado</span>
+                <span class="badge badge-suave">Archivado</span>
+            </div>
+            <div class="alert alert-info">Mensaje informativo del sistema.</div>
+            <div class="alert alert-success">Operación completada con éxito.</div>
+            <div class="alert alert-warning">Atención: revisá los datos ingresados.</div>
+            <div class="alert alert-error">Error: no se pudo guardar el cambio.</div>
+        </section>
+    </main>
+</body>
+</html>

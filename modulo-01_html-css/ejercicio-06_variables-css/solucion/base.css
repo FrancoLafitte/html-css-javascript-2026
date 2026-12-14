@@ -1,0 +1,32 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: var(--fs-base);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: var(--sp-lg);
+}
+
+section {
+    margin-bottom: var(--sp-xl);
+}
+
+
+h1 { font-size: var(--fs-2xl); margin: 0 0 var(--sp-md); }
+h2 { font-size: var(--fs-xl); margin: 0 0 var(--sp-md); }
+h3 { font-size: var(--fs-lg); margin: 0 0 var(--sp-sm); }
+h4 { font-size: var(--fs-base); margin: 0 0 var(--sp-sm); }
+p  { font-size: var(--fs-base); margin: 0 0 var(--sp-sm); }
+small { font-size: var(--fs-sm); color: var(--color-texto-suave); }
